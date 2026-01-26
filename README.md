@@ -93,7 +93,8 @@ This list focuses on **agent-oriented AI development**, including single-agent a
 
 ## Tools and Utilities
 
-### Observability and Monitoring
+<details>
+<summary><strong>Observability and Monitoring</strong></summary>
 
 - **LangSmith**  
   Observability, debugging, and evaluation platform for LangChain-based agents.  
@@ -109,9 +110,10 @@ This list focuses on **agent-oriented AI development**, including single-agent a
   Observability and analytics layer for LLM API usage, including latency and cost tracking.  
   [Site](https://www.helicone.ai/) · [Docs](https://docs.helicone.ai/)
 
----
+</details>
 
-### Evaluation and Testing
+<details>
+<summary><strong>Evaluation and Testing</strong></summary>
 
 - **RAGAS**  
   Evaluation framework for retrieval-augmented generation systems.  
@@ -127,9 +129,10 @@ This list focuses on **agent-oriented AI development**, including single-agent a
   Tool for testing, comparing, and validating prompts and LLM outputs.  
   [Repo](https://github.com/promptfoo/promptfoo) · [Docs](https://promptfoo.dev/docs)
 
----
+</details>
 
-### Vector Databases
+<details>
+<summary><strong>Vector Databases</strong></summary>
 
 - **Pinecone**  
   Managed vector database designed for production-scale semantic search and RAG systems.  
@@ -149,27 +152,95 @@ This list focuses on **agent-oriented AI development**, including single-agent a
   Lightweight open-source vector database focused on developer experience.  
   [Repo](https://github.com/chroma-core/chroma) · [Docs](https://docs.trychroma.com/)
 
----
+</details>
 
-### Workflow and Orchestration
+<details>
+<summary><strong>Workflow and Orchestration</strong></summary>
 
 - **Temporal**  
-  Durable execution platform for long-running and stateful workflows, often used with agents.  
+  Durable execution platform for long-running and stateful workflows, often used with agent systems.  
   [Site](https://temporal.io/) · [Docs](https://docs.temporal.io/)
 
 - **Prefect**  
   Workflow orchestration tool for data and AI pipelines.  
   [Repo](https://github.com/PrefectHQ/prefect) · [Docs](https://docs.prefect.io/)
 
+</details>
 
 ## Use Cases
 
-> 🚧 Content coming next
+<details>
+<summary><strong>Customer Support and Conversational Agents</strong></summary>
 
+- **Google ADK Customer Service Agent**  
+  Reference implementation of a customer service agent using Google’s Agent Development Kit.  
+  [Repo](https://github.com/google/adk-samples/tree/main/python/agents/customer-service)
 
-## Learning Resources
+- **Azure Customer Service Conversational Insights**  
+  End-to-end conversational agent solution for customer support scenarios on Azure.  
+  [Repo](https://github.com/Azure-Samples/customer-service-conversational-insights-with-azure-openai-services)
 
-> 🚧 Content coming next
+</details>
+
+<details>
+<summary><strong>Retrieval-Augmented Generation (RAG)</strong></summary>
+
+- **Azure Contoso Chat**  
+  Complete reference architecture for a RAG-based enterprise chat application.  
+  [Repo](https://github.com/Azure-Samples/contoso-chat)
+
+- **Google Agentic RAG**  
+  Agentic RAG example built on Google Cloud’s Agent Starter Pack.  
+  [Repo](https://github.com/GoogleCloudPlatform/agent-starter-pack/tree/main/agent_starter_pack/agents/agentic_rag)
+
+- **LlamaIndex RAG Examples**  
+  Collection of practical RAG examples using LlamaIndex.  
+  [Repo](https://github.com/run-llama/llama_index/tree/main/docs/examples)
+
+</details>
+
+<details>
+<summary><strong>Multi-Agent Systems</strong></summary>
+
+- **CrewAI Examples**  
+  Example projects demonstrating collaborative multi-agent workflows with CrewAI.  
+  [Repo](https://github.com/joaomdmoura/crewAI-examples)
+
+- **AutoGen Multi-Agent Notebooks**  
+  Research-oriented examples of multi-agent coordination using AutoGen.  
+  [Repo](https://github.com/microsoft/autogen/tree/main/notebook)
+
+- **Google Multi-Agent Marketing Agency**  
+  Multi-agent system simulating a marketing agency built with Google ADK.  
+  [Repo](https://github.com/google/adk-samples/tree/main/python/agents/marketing-agency)
+
+</details>
+
+<details>
+<summary><strong>Code and Developer Assistants</strong></summary>
+
+- **Software Bug Assistant (Google ADK)**  
+  Agent designed to assist with debugging and software issue analysis.  
+  [Repo](https://github.com/google/adk-samples/tree/main/python/agents/software-bug-assistant)
+
+- **Plumber Data Engineering Assistant**  
+  Agent focused on assisting with data engineering tasks and pipelines.  
+  [Repo](https://github.com/google/adk-samples/tree/main/python/agents/plumber-data-engineering-assistant)
+
+</details>
+
+<details>
+<summary><strong>Voice and Real-Time Agents</strong></summary>
+
+- **Google Realtime Conversational Agent**  
+  Example of a real-time conversational agent built with Google ADK.  
+  [Repo](https://github.com/google/adk-samples/tree/main/python/agents/realtime-conversational-agent)
+
+- **OpenAI Realtime API Examples**  
+  Examples showcasing real-time and voice-enabled agents using OpenAI APIs.  
+  [Repo](https://github.com/openai/openai-realtime-api-beta)
+
+</details>
 
 
 ## Contributing
