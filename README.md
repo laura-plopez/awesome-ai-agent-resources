@@ -39,7 +39,32 @@ This list focuses on **agent-oriented AI development**, including single-agent a
 
 ## Templates and Starter Kits
 
-> 🚧 Content coming next
+### Google Cloud
+
+#### Agent Starter Pack
+- 🔗 [Repository](https://github.com/GoogleCloudPlatform/agent-starter-pack)
+- 📖 [Documentation](https://googlecloudplatform.github.io/agent-starter-pack/)
+- 🎯 **Includes**: CI/CD, observability, infrastructure as code, frontend & backend
+- 💡 **Best for**: Deploying production-ready agents on Google Cloud
+- 🏷️ Tags: `official` `production-ready` `starter` `reference-architecture`
+
+#### ADK Samples (Agent Development Kit)
+- 🔗 [Repository](https://github.com/google/adk-samples)
+- 📖 [Documentation](https://google.github.io/adk-docs/)
+- 🎯 **Includes**: 20+ agent examples across Python, TypeScript, Go, and Java
+- 💡 **Best for**: Learning agent patterns and architectures
+- 🏷️ Tags: `official` `examples` `multi-agent`
+
+---
+
+### Microsoft Azure
+
+#### Azure AI App Templates
+- 🔗 [Repository](https://github.com/Azure/ai-app-templates)
+- 📖 [Documentation](https://azure.github.io/ai-app-templates/)
+- 🎯 **Includes**: Production-ready AI app templates with `azd` deployment
+- 💡 **Best for**: Quickly deploying AI agents on Azure
+- 🏷️ Tags: `official` `production-ready` `starter`
 
 ---
 
