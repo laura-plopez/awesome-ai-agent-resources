@@ -15,7 +15,6 @@ This list focuses on **agent-oriented AI development**, including single-agent a
 - [Official SDKs](#official-sdks)
 - [Tools and Utilities](#tools-and-utilities)
 - [Use Cases](#use-cases)
-- [Learning Resources](#learning-resources)
 - [Contributing](#contributing)
 - [License](#license)
 
@@ -178,7 +177,7 @@ This list focuses on **agent-oriented AI development**, including single-agent a
 
 - **Azure Customer Service Conversational Insights**  
   End-to-end conversational agent solution for customer support scenarios on Azure.  
-  [Repo](https://github.com/Azure-Samples/customer-service-conversational-insights-with-azure-openai-services)
+  [Repo](https://github.com/Azure-Samples/communication-services-AI-customer-service-sample)
 
 </details>
 
