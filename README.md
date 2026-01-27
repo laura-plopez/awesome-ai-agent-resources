@@ -33,7 +33,7 @@ This list focuses on **agent-oriented AI development**, including single-agent a
   **Requires**: Google Cloud account, Vertex AI
 
 - **Google Agentic Workflows Samples**  
-  Collection of official examples showcasing agentic workflows (RAG, assistants, voice, etc.) built on Vertex AI and the Agent Development Kit (ADK).
+  Collection of official examples showcasing agentic workflows (RAG, assistants, voice, etc.) built on Vertex AI and the ADK.  
   [Repo](https://github.com/google/adk-samples)
 
   **Requires**: Google Cloud account, Vertex AI
@@ -80,8 +80,7 @@ This list focuses on **agent-oriented AI development**, including single-agent a
 
 - **LangGraph**  
   Graph-based framework for building stateful and deterministic agent workflows.  
-  [Repo](https://github.com/langchain-ai/langgraph) · [Docs](https://langchain-ai.github.io/
-  langgraph/)
+  [Repo](https://github.com/langchain-ai/langgraph) · [Docs](https://langchain-ai.github.io/langgraph/)
 
 - **Letta (formerly MemGPT)**  
   Framework designed for stateful agents with long-term memory, suited for use cases where persistent context is critical.  
