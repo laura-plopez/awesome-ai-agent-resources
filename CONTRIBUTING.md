@@ -1,32 +1,32 @@
 # Contributing to Awesome AI Agent Resources
 
 Thanks for your interest in contributing 🙌  
-This repository follows the **Awesome List** standards and prioritizes **quality over quantity**.
+This repository follows **Awesome List** principles and prioritizes **quality, relevance, and clarity**.
 
----
 
 ## Scope
 
-Before contributing, please make sure the resource fits the scope of this repository:
+Before contributing, make sure the resource fits the scope of this repository:
 
 - Agent-oriented AI development (single-agent or multi-agent systems)
 - Official SDKs, templates, or reference implementations
-- Production-ready or educational resources with clear agent logic
+- Production-ready or clearly usable examples
 - Actively maintained projects
+
 
 ## What we accept ✅
 
 - Official resources from AI providers (OpenAI, Google, Microsoft, Anthropic, etc.)
 - Production-ready starter templates
-- Reference architectures and end-to-end examples
-- Actively maintained open-source projects (last meaningful update within 6 months)
+- Reference architectures and end-to-end agent examples
+- Actively maintained open-source projects
 - Tools related to observability, evaluation, or orchestration of agents
 
 
 ## What we do NOT accept ❌
 
 - Base model listings
-- Research-only papers without implementations
+- Research papers without usable implementations
 - Prompt collections without agent logic
 - Deprecated, archived, or unmaintained repositories
 - Paid-only products without a free tier
@@ -35,38 +35,13 @@ Before contributing, please make sure the resource fits the scope of this reposi
 
 ## Required format
 
-Every new entry **must** follow this format:
+Every new entry **must follow the existing format used in the README**.
 
-#### Project Name
-- 🔗 [Repository or Portal]()
-- 📖 [Documentation]()
-- 🎯 **Includes**:
-- 💡 **Best for**:
-- 🏷️ Tags: `tag1` `tag2`
+General structure:
 
-Please keep descriptions concise and factual.
+```md
+- **Project Name**  
+  Short, factual description of what the project does.  
+  [Repo or Site](link) · [Docs](link)
 
-## Guidelines
-
-- Keep entries **alphabetically ordered** within each section
-- Use only tags defined in the repository tag glossary
-- Avoid subjective or promotional language
-- Verify that all links work
-- Avoid duplicate entries
-
-
-## Pull Request checklist
-
-Before submitting your PR, make sure:
-
-- [ ] The resource fits the repository scope
-- [ ] The required format is followed
-- [ ] Tags are consistent with the glossary
-- [ ] Links have been verified
-- [ ] The section remains alphabetically ordered
-
-PRs that do not follow these guidelines may be closed without review.
-
----
-
-Thank you for helping keep this list useful and high-quality 🚀
+  **Requires**: Only include this line if it affects adoption or usage
