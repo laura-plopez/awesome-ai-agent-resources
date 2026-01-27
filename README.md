@@ -22,24 +22,41 @@ This list focuses on **agent-oriented AI development**, including single-agent a
 
 ### Google Cloud
 
+- **ADK Samples (Agent Development Kit)**  
+  Collection of agent examples demonstrating common patterns and architectures across multiple languages.  
+  [Repo](https://github.com/google/adk-samples) · [Docs](https://google.github.io/adk-docs/)
+
 - **Agent Starter Pack**  
   Official production-ready agent template for Google Cloud, including infrastructure, CI/CD, and observability.  
   [Repo](https://github.com/GoogleCloudPlatform/agent-starter-pack) · [Docs](https://googlecloudplatform.github.io/agent-starter-pack/)
 
   **Requires**: Google Cloud account, Vertex AI
 
-- **ADK Samples (Agent Development Kit)**  
-  Collection of agent examples demonstrating common patterns and architectures across multiple languages.  
-  [Repo](https://github.com/google/adk-samples) · [Docs](https://google.github.io/adk-docs/)
+- **Google Agentic Workflows Samples**  
+  Collection of official examples showcasing agentic workflows (RAG, assistants, voice, etc.) built on Vertex AI and the Agent Development Kit (ADK).
+  [Repo](https://github.com/google/adk-samples)
+
+  **Requires**: Google Cloud account, Vertex AI
 
 ### Microsoft Azure
 
-- **Azure AI App Templates**  
-  Production-ready AI agent application templates with automated Azure deployment using `azd`.  
-  [Repo](https://github.com/Azure/ai-app-templates) · [Docs](https://azure.github.io/ai-app-templates/)
+- **Azure AI Agent Samples**  
+  Official examples of agents and workflows built using Azure AI Studio and Azure OpenAI.  
+  [Repo](https://github.com/Azure/azure-search-openai-demo)
 
   **Requires**: Azure account
 
+### OpenAI
+
+- **OpenAI Agents & RAG Cookbook Examples**  
+  Collection of official examples for building agents, using tools, implementing RAG, and creating multi-step workflows with OpenAI APIs.  
+  [Repo](https://github.com/openai/openai-cookbook)
+
+- **OpenAI Realtime / Voice Agents Starter**  
+  Examples of real-time and voice-enabled agents built on OpenAI’s Realtime API.  
+  [Repo](https://github.com/openai/openai-realtime-api-beta)
+
+  **Requires**: OpenAI API access
 
 ## Agent Frameworks
 
@@ -51,18 +68,36 @@ This list focuses on **agent-oriented AI development**, including single-agent a
   Lightweight framework for role-based multi-agent orchestration with simple abstractions.  
   [Repo](https://github.com/joaomdmoura/crewAI) · [Docs](https://docs.crewai.com/)
 
+- **Flowise**  
+  Popular visual builder for orchestrating agents and RAG pipelines using LangChain, LlamaIndex, and multiple model providers.  
+  [Repo](https://github.com/FlowiseAI/Flowise) · [Docs](https://docs.flowiseai.com/)
+
+  **Requires**: LangChain or LlamaIndex
+
 - **LangChain**  
   Popular framework for building agents with tools, memory, and broad ecosystem integrations.  
   [Repo](https://github.com/langchain-ai/langchain) · [Docs](https://python.langchain.com/)
 
 - **LangGraph**  
   Graph-based framework for building stateful and deterministic agent workflows.  
-  [Repo](https://github.com/langchain-ai/langgraph) · [Docs](https://langchain-ai.github.io/langgraph/)
+  [Repo](https://github.com/langchain-ai/langgraph) · [Docs](https://langchain-ai.github.io/
+  langgraph/)
+
+- **Letta (formerly MemGPT)**  
+  Framework designed for stateful agents with long-term memory, suited for use cases where persistent context is critical.  
+  [Repo](https://github.com/letta-ai/letta) · [Docs](https://docs.letta.ai/)
+
+- **LlamaIndex**  
+  Widely adopted framework for RAG and building agents over proprietary data, with deep integrations across the LLM ecosystem.  
+  [Repo](https://github.com/run-llama/llama_index) · [Docs](https://docs.llamaindex.ai/)
+
+- **Rasa**  
+  Widely used framework for conversational assistants and task-oriented agents, with a strong focus on production and enterprise deployment.  
+  [Repo](https://github.com/RasaHQ/rasa) · [Docs](https://rasa.com/docs/)
 
 - **Semantic Kernel**  
   Enterprise-oriented SDK for orchestrating agents, planners, plugins, and memory across multiple languages.  
   [Repo](https://github.com/microsoft/semantic-kernel) · [Docs](https://learn.microsoft.com/semantic-kernel/)
-
 
 ## Official SDKs
 
