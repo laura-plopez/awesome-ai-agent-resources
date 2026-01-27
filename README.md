@@ -66,17 +66,11 @@ This list focuses on **agent-oriented AI development**, including single-agent a
 
 ## Official SDKs
 
-- **OpenAI SDKs**  
-  Official SDKs for building agents with OpenAI models and APIs.  
-  [Python](https://github.com/openai/openai-python) · [Node.js](https://github.com/openai/openai-node) · [.NET](https://github.com/openai/openai-dotnet)
+- **Anthropic SDKs (Claude)**  
+  Official SDKs for building agent systems using Claude models.  
+  [Python](https://github.com/anthropics/anthropic-sdk-python) · [TypeScript](https://github.com/anthropics/anthropic-sdk-typescript)
 
-  **Requires**: OpenAI API access
-
-- **Google Vertex AI SDKs**  
-  SDKs for integrating Gemini models and agent workflows on Google Cloud.  
-  [Python](https://github.com/googleapis/python-aiplatform) · [Node.js](https://github.com/googleapis/nodejs-vertexai)
-
-  **Requires**: Google Cloud account
+  **Requires**: Anthropic API access
 
 - **Azure OpenAI SDKs**  
   Enterprise-grade SDKs for OpenAI models hosted on Azure.  
@@ -84,16 +78,26 @@ This list focuses on **agent-oriented AI development**, including single-agent a
 
   **Requires**: Azure account
 
-- **Anthropic SDKs (Claude)**  
-  Official SDKs for building agent systems using Claude models.  
-  [Python](https://github.com/anthropics/anthropic-sdk-python) · [TypeScript](https://github.com/anthropics/anthropic-sdk-typescript)
+- **Google Vertex AI SDKs**  
+  SDKs for integrating Gemini models and agent workflows on Google Cloud.  
+  [Python](https://github.com/googleapis/python-aiplatform) · [Node.js](https://github.com/googleapis/nodejs-vertexai)
 
-  **Requires**: Anthropic API access
+  **Requires**: Google Cloud account
+
+- **OpenAI SDKs**  
+  Official SDKs for building agents with OpenAI models and APIs.  
+  [Python](https://github.com/openai/openai-python) · [Node.js](https://github.com/openai/openai-node) · [.NET](https://github.com/openai/openai-dotnet)
+
+  **Requires**: OpenAI API access
 
 ## Tools and Utilities
 
 <details>
 <summary><strong>Observability and Monitoring</strong></summary>
+
+- **Helicone**  
+  Observability and analytics layer for LLM API usage, including latency and cost tracking.  
+  [Site](https://www.helicone.ai/) · [Docs](https://docs.helicone.ai/)
 
 - **LangSmith**  
   Observability, debugging, and evaluation platform for LangChain-based agents.  
@@ -105,20 +109,10 @@ This list focuses on **agent-oriented AI development**, including single-agent a
   Open-source observability and tracing platform for LLM applications and agents.  
   [Repo](https://github.com/langfuse/langfuse) · [Docs](https://langfuse.com/docs)
 
-- **Helicone**  
-  Observability and analytics layer for LLM API usage, including latency and cost tracking.  
-  [Site](https://www.helicone.ai/) · [Docs](https://docs.helicone.ai/)
-
 </details>
 
 <details>
 <summary><strong>Evaluation and Testing</strong></summary>
-
-- **RAGAS**  
-  Evaluation framework for retrieval-augmented generation systems.  
-  [Repo](https://github.com/explodinggradients/ragas) · [Docs](https://docs.ragas.io/)
-
-  **Requires**: RAG-based system
 
 - **DeepEval**  
   Testing and evaluation framework for LLMs and agent pipelines.  
@@ -128,10 +122,24 @@ This list focuses on **agent-oriented AI development**, including single-agent a
   Tool for testing, comparing, and validating prompts and LLM outputs.  
   [Repo](https://github.com/promptfoo/promptfoo) · [Docs](https://promptfoo.dev/docs)
 
+- **RAGAS**  
+  Evaluation framework for retrieval-augmented generation systems.  
+  [Repo](https://github.com/explodinggradients/ragas) · [Docs](https://docs.ragas.io/)
+
+  **Requires**: RAG-based system
+
 </details>
 
 <details>
 <summary><strong>Vector Databases</strong></summary>
+
+- **Chroma**  
+  Lightweight open-source vector database focused on developer experience.  
+  [Repo](https://github.com/chroma-core/chroma) · [Docs](https://docs.trychroma.com/)
+
+- **Qdrant**  
+  High-performance open-source vector database written in Rust.  
+  [Repo](https://github.com/qdrant/qdrant) · [Docs](https://qdrant.tech/documentation/)
 
 - **Pinecone**  
   Managed vector database designed for production-scale semantic search and RAG systems.  
@@ -143,26 +151,18 @@ This list focuses on **agent-oriented AI development**, including single-agent a
   Open-source vector database with hybrid search and GraphQL API.  
   [Repo](https://github.com/weaviate/weaviate) · [Docs](https://weaviate.io/developers/weaviate)
 
-- **Qdrant**  
-  High-performance open-source vector database written in Rust.  
-  [Repo](https://github.com/qdrant/qdrant) · [Docs](https://qdrant.tech/documentation/)
-
-- **Chroma**  
-  Lightweight open-source vector database focused on developer experience.  
-  [Repo](https://github.com/chroma-core/chroma) · [Docs](https://docs.trychroma.com/)
-
 </details>
 
 <details>
 <summary><strong>Workflow and Orchestration</strong></summary>
 
-- **Temporal**  
-  Durable execution platform for long-running and stateful workflows, often used with agent systems.  
-  [Site](https://temporal.io/) · [Docs](https://docs.temporal.io/)
-
 - **Prefect**  
   Workflow orchestration tool for data and AI pipelines.  
   [Repo](https://github.com/PrefectHQ/prefect) · [Docs](https://docs.prefect.io/)
+
+- **Temporal**  
+  Durable execution platform for long-running and stateful workflows, often used with agent systems.  
+  [Site](https://temporal.io/) · [Docs](https://docs.temporal.io/)
 
 </details>
 
@@ -171,13 +171,13 @@ This list focuses on **agent-oriented AI development**, including single-agent a
 <details>
 <summary><strong>Customer Support and Conversational Agents</strong></summary>
 
-- **Google ADK Customer Service Agent**  
-  Reference implementation of a customer service agent using Google’s Agent Development Kit.  
-  [Repo](https://github.com/google/adk-samples/tree/main/python/agents/customer-service)
-
 - **Azure Customer Service Conversational Insights**  
   End-to-end conversational agent solution for customer support scenarios on Azure.  
   [Repo](https://github.com/Azure-Samples/communication-services-AI-customer-service-sample)
+
+- **Google ADK Customer Service Agent**  
+  Reference implementation of a customer service agent using Google’s Agent Development Kit.  
+  [Repo](https://github.com/google/adk-samples/tree/main/python/agents/customer-service)
 
 </details>
 
@@ -201,13 +201,13 @@ This list focuses on **agent-oriented AI development**, including single-agent a
 <details>
 <summary><strong>Multi-Agent Systems</strong></summary>
 
-- **CrewAI Examples**  
-  Example projects demonstrating collaborative multi-agent workflows with CrewAI.  
-  [Repo](https://github.com/joaomdmoura/crewAI-examples)
-
 - **AutoGen Multi-Agent Notebooks**  
   Research-oriented examples of multi-agent coordination using AutoGen.  
   [Repo](https://github.com/microsoft/autogen/tree/main/notebook)
+
+- **CrewAI Examples**  
+  Example projects demonstrating collaborative multi-agent workflows with CrewAI.  
+  [Repo](https://github.com/joaomdmoura/crewAI-examples)
 
 - **Google Multi-Agent Marketing Agency**  
   Multi-agent system simulating a marketing agency built with Google ADK.  
