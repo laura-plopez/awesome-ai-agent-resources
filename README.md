@@ -22,10 +22,6 @@ This list focuses on **agent-oriented AI development**, including single-agent a
 
 ### Google Cloud
 
-- **ADK Samples (Agent Development Kit)**  
-  Collection of agent examples demonstrating common patterns and architectures across multiple languages.  
-  [Repo](https://github.com/google/adk-samples) · [Docs](https://google.github.io/adk-docs/)
-
 - **Agent Starter Pack**  
   Official production-ready agent template for Google Cloud, including infrastructure, CI/CD, and observability.  
   [Repo](https://github.com/GoogleCloudPlatform/agent-starter-pack) · [Docs](https://googlecloudplatform.github.io/agent-starter-pack/)
@@ -34,15 +30,15 @@ This list focuses on **agent-oriented AI development**, including single-agent a
 
 - **Google Agentic Workflows Samples**  
   Collection of official examples showcasing agentic workflows (RAG, assistants, voice, etc.) built on Vertex AI and the ADK.  
-  [Repo](https://github.com/google/adk-samples)
+  [Repo](https://github.com/google/adk-samples) · [Docs](https://google.github.io/adk-docs/)
 
   **Requires**: Google Cloud account, Vertex AI
 
 ### Microsoft Azure
 
 - **Azure AI Agent Samples**  
-  Official examples of agents and workflows built using Azure AI Studio and Azure OpenAI.  
-  [Repo](https://github.com/Azure/azure-search-openai-demo)
+  Official examples of agents and workflows built using Azure AI Studio.  
+  [Repo](https://github.com/Azure-Samples/azureai-samples)
 
   **Requires**: Azure account
 
@@ -237,7 +233,7 @@ This list focuses on **agent-oriented AI development**, including single-agent a
 
 - **AutoGen Multi-Agent Notebooks**  
   Research-oriented examples of multi-agent coordination using AutoGen.  
-  [Repo](https://github.com/microsoft/autogen/tree/main/notebook)
+  [Repo](https://github.com/microsoft/autogen/tree/main/python/packages/autogen-studio)
 
 - **CrewAI Examples**  
   Example projects demonstrating collaborative multi-agent workflows with CrewAI.  
