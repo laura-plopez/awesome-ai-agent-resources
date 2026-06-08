@@ -139,6 +139,10 @@ This list focuses on **agent-oriented AI development**, including single-agent a
   Open-source observability and tracing platform for LLM applications and agents.  
   [Repo](https://github.com/langfuse/langfuse) · [Docs](https://langfuse.com/docs)
 
+- **TWZRD Agent Intel**  
+  On-chain trust scoring and identity verification for AI agents on Solana. MCP server exposes `score_agent`, `preflight_check` (free), and `get_trust_receipt` (HTTP 402 micropayment) — lets agent systems monitor and verify peer-agent trustworthiness before delegating tasks or funds.  
+  [Site](https://intel.twzrd.xyz) · [MCP](https://intel.twzrd.xyz/mcp)
+
 </details>
 
 <details>
