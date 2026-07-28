@@ -152,6 +152,10 @@ This list focuses on **agent-oriented AI development**, including single-agent a
   Tool for testing, comparing, and validating prompts and LLM outputs.  
   [Repo](https://github.com/promptfoo/promptfoo) · [Docs](https://promptfoo.dev/docs)
 
+- **ClawBench**  
+  Open-source benchmark for evaluating browser agents on 283 everyday tasks across 163 live production websites, with execution traces and safe submission interception.  
+  [Repo](https://github.com/TIGER-AI-Lab/ClawBench) · [Project](https://claw-bench.com/) · [Paper](https://arxiv.org/abs/2604.08523)
+
 - **RAGAS**  
   Evaluation framework for retrieval-augmented generation systems.  
   [Repo](https://github.com/explodinggradients/ragas) · [Docs](https://docs.ragas.io/)
