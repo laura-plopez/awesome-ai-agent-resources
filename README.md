@@ -139,6 +139,10 @@ This list focuses on **agent-oriented AI development**, including single-agent a
   Open-source observability and tracing platform for LLM applications and agents.  
   [Repo](https://github.com/langfuse/langfuse) · [Docs](https://langfuse.com/docs)
 
+- **NeoMundi Evidence Gateway**  
+  Checks the integrity of exported AI runtime evidence archives against a published specification and conformance corpus.  
+  [Repository](https://github.com/neomundi-io/neomundi-evidence-gateway) · [Documentation](https://github.com/neomundi-io/neomundi-evidence-gateway#readme)
+
 </details>
 
 <details>
